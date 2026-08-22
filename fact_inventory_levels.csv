@@ -1,0 +1,13 @@
+"inventory_id","product_id","warehouse_location","current_stock_qty","avg_daily_demand","lead_time_days","safety_stock_qty"
+1,SKU-8001,Calgary Main Hub,2,0.2,35,3
+2,SKU-8002,Edmonton Depot,1,0.1,40,2
+3,SKU-8003,Calgary Main Hub,45,2.5,12,15
+4,SKU-8004,Edmonton Depot,15,1.2,14,10
+5,SKU-8005,Edmonton Depot,120,5.0,18,40
+6,SKU-8006,Edmonton Depot,90,3.5,12,25
+7,SKU-8007,Vancouver Terminal,18,4.0,14,30
+8,SKU-8008,Vancouver Terminal,40,3.0,14,20
+9,SKU-8009,Saskatoon Warehouse,600,8.0,15,60
+10,SKU-8010,Saskatoon Warehouse,950,10.0,12,70
+11,SKU-8011,Edmonton Depot,400,15.0,8,100
+12,SKU-8012,Vancouver Terminal,1200,20.0,7,120
