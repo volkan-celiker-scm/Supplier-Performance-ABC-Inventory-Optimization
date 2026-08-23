@@ -5,7 +5,7 @@
 ## 📌 Executive Summary & Business Scenario
 An industrial distributor operating across Western Canadian hubs (**Calgary, Edmonton, Vancouver, and Saskatoon**) experienced inventory imbalances: high holding costs on slow-moving tail spend parts occurring alongside stockouts on high-cost capital equipment. Additionally, unmonitored supplier defect rates and transit delays inflated the total cost of ownership.
 
-This project builds a data-driven **Supply Chain Control Tower** using **SQL and Power BI**. The system categorizes inventory spend via **Pareto (80/20 Rule) ABC Classification**, evaluates vendor reliability, calculates dynamic **Reorder Points (ROP)** and **Days of Supply (DOS)**, and quantifies **excess working capital bloat** ($CAD).
+This project builds a data-driven **Procurement & Inventory Control Tower** using **SQL and Power BI**. The system categorizes inventory spend via **Pareto (80/20 Rule) ABC Classification**, evaluates vendor reliability, calculates dynamic **Reorder Points (ROP)** and **Days of Supply (DOS)**, and quantifies **excess working capital bloat** ($CAD).
 
 <br>
 
