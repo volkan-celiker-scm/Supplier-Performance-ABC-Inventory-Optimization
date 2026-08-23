@@ -5,7 +5,7 @@
 ## 📌 Executive Summary & Business Scenario
 An industrial distributor operating across Western Canadian hubs (**Calgary, Edmonton, Vancouver, and Saskatoon**) experienced inventory imbalances: high holding costs on slow-moving tail spend parts occurring alongside stockouts on high-cost capital equipment. Additionally, unmonitored supplier defect rates and transit delays inflated the total cost of ownership.
 
-This project builds a data-driven **Supply Chain Control Tower** using **SQL and Power BI**. The system categorizes inventory spend via **Pareto 80/20 ABC Classification**, evaluates vendor reliability, calculates dynamic **Reorder Points (ROP)** and **Days of Supply (DOS)**, and quantifies **excess working capital bloat** ($CAD).
+This project builds a data-driven **Supply Chain Control Tower** using **SQL and Power BI**. The system categorizes inventory spend via **Pareto (80/20 Rule) ABC Classification**, evaluates vendor reliability, calculates dynamic **Reorder Points (ROP)** and **Days of Supply (DOS)**, and quantifies **excess working capital bloat** ($CAD).
 
 <br>
 
@@ -40,7 +40,7 @@ To optimize query execution and enable dynamic DAX slicing, raw ERP transactiona
 
 ## 🔑 Production SQL Analytics Engine
 
-### 1. Dynamic Pareto (80/20) ABC Spend Engine
+### 1. Dynamic Pareto ABC Classification
 Aggregates multi-order spend per SKU and computes running cumulative spend percentages via SQL Window Functions:
 
 ```sql
@@ -137,7 +137,7 @@ ORDER BY total_procurement_spend DESC;
 
 ```
 
-### 3. SCM Inventory Optimization Engine (ROP, DOS & Excess Capital)
+### 3. Inventory Optimization (ROP, DOS & Excess Capital)
 
 Calculates replenishment math across warehouse locations to isolate stockout threats and capital bloat:
 
